@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy | かんたん自動化ツールボックス</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.8;color:#202124}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:6px;vertical-align:top}a{color:#1a73e8}</style></head><body>
 <p><a href="./">← ホーム / Home</a></p>
 <div class="markdown-heading"><h1 class="heading-element">Privacy Policy — Kantan Automation Toolbox</h1><a id="user-content-privacy-policy--kantan-automation-toolbox" class="anchor" aria-label="Permalink: Privacy Policy — Kantan Automation Toolbox" href="#privacy-policy--kantan-automation-toolbox"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>Last updated: December 25, 2026
+<p>Last updated: December 30, 2026
 Provider: GAS Jidoka Studio ("we") — Contact: <a href="mailto:gas.jidoka.studio@gmail.com">gas.jidoka.studio@gmail.com</a></p>
 <p>This policy explains how the Google Sheets add-on "Kantan Automation Toolbox" (かんたん自動化ツールボックス, the "Add-on") handles information.</p>
 <div class="markdown-heading"><h2 class="heading-element">1. Summary</h2><a id="user-content-1-summary" class="anchor" aria-label="Permalink: 1. Summary" href="#1-summary"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
@@ -33,6 +33,16 @@ Provider: GAS Jidoka Studio ("we") — Contact: <a href="mailto:gas.jidoka.studi
 <td>Document properties of that spreadsheet</td>
 </tr>
 <tr>
+<td>Invoice settings (issuer name, registration number, bank details, payment term)</td>
+<td>Reusing them for the next invoices</td>
+<td>Document properties of that spreadsheet</td>
+</tr>
+<tr>
+<td>Ranges highlighted by the duplicate check</td>
+<td>Removing the highlight</td>
+<td>Document properties of that spreadsheet</td>
+</tr>
+<tr>
 <td>Monthly usage counts, PDF folder ID, license status</td>
 <td>Free-tier limits and reusing the output folder</td>
 <td>Your Apps Script user properties</td>
@@ -52,14 +62,17 @@ Provider: GAS Jidoka Studio ("we") — Contact: <a href="mailto:gas.jidoka.studi
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">4. Google user data (Limited Use)</h2><a id="user-content-4-google-user-data-limited-use" class="anchor" aria-label="Permalink: 4. Google user data (Limited Use)" href="#4-google-user-data-limited-use"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>The Add-on's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="nofollow">Google API Services User Data Policy</a>, including the Limited Use requirements. Data is used only to provide and improve user-facing features of the Add-on.</p>
-<div class="markdown-heading"><h2 class="heading-element">5. Deletion</h2><a id="user-content-5-deletion" class="anchor" aria-label="Permalink: 5. Deletion" href="#5-deletion"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element">5. Retention and deletion</h2><a id="user-content-5-retention-and-deletion" class="anchor" aria-label="Permalink: 5. Retention and deletion" href="#5-retention-and-deletion"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
+<li>The settings above are kept in Apps Script property storage on Google until you delete them. We cannot see them and keep no copy.</li>
+<li>"Delete saved settings" (保存した設定を削除) in the sidebar's plan tab stops auto-reply and deletes the open spreadsheet's settings, the PDF folder ID and license information. Monthly usage counts remain to enforce the free limit.</li>
+<li>For deletion requests or questions, email us at the contact address above.</li>
 <li>Click "Stop" in the auto-reply panel to delete the form-submit trigger. After uninstalling, no further processing occurs.</li>
 <li>Revoke access at <a href="https://myaccount.google.com/connections" rel="nofollow">https://myaccount.google.com/connections</a>.</li>
 <li>Sheets and PDFs created by the Add-on are your files; delete them yourself if no longer needed.</li>
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">6. Security</h2><a id="user-content-6-security" class="anchor" aria-label="Permalink: 6. Security" href="#6-security"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>All communication uses HTTPS. Outbound requests are restricted to <a href="http://www.googleapis.com" rel="nofollow">www.googleapis.com</a> and api.gumroad.com.</p>
+<p>All communication uses HTTPS. Stored settings are protected by Google's encryption at rest, and access is controlled by your Google account and the spreadsheet's sharing permissions. Outbound requests are restricted to <a href="http://www.googleapis.com" rel="nofollow">www.googleapis.com</a> and api.gumroad.com.</p>
 <div class="markdown-heading"><h2 class="heading-element">7. Changes</h2><a id="user-content-7-changes" class="anchor" aria-label="Permalink: 7. Changes" href="#7-changes"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Changes will be announced on this page with an updated "Last updated" date.</p>
 

@@ -2,7 +2,7 @@
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>プライバシーポリシー | かんたん自動化ツールボックス</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.8;color:#202124}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:6px;vertical-align:top}a{color:#1a73e8}</style></head><body>
 <p><a href="./">← ホーム / Home</a></p>
 <div class="markdown-heading"><h1 class="heading-element">プライバシーポリシー（かんたん自動化ツールボックス）</h1><a id="user-content-プライバシーポリシーかんたん自動化ツールボックス" class="anchor" aria-label="Permalink: プライバシーポリシー（かんたん自動化ツールボックス）" href="#プライバシーポリシーかんたん自動化ツールボックス"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>最終更新日：2026年12月25日
+<p>最終更新日：2026年12月30日
 提供者：GAS自動化スタジオ（以下「提供者」）　お問い合わせ：<a href="mailto:gas.jidoka.studio@gmail.com">gas.jidoka.studio@gmail.com</a></p>
 <p>本ポリシーは、Google スプレッドシート用アドオン「かんたん自動化ツールボックス」（以下「本アドオン」）が扱う情報について説明します。</p>
 <div class="markdown-heading"><h2 class="heading-element">1. 基本方針</h2><a id="user-content-1-基本方針" class="anchor" aria-label="Permalink: 1. 基本方針" href="#1-基本方針"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
@@ -33,6 +33,16 @@
 <td>当該スプレッドシートのドキュメントプロパティ</td>
 </tr>
 <tr>
+<td>請求書の設定（発行者名・登録番号・振込先・支払期限）</td>
+<td>次回の請求書作成で再利用するため</td>
+<td>当該スプレッドシートのドキュメントプロパティ</td>
+</tr>
+<tr>
+<td>重複チェックで色付けした範囲</td>
+<td>色を消すため</td>
+<td>当該スプレッドシートのドキュメントプロパティ</td>
+</tr>
+<tr>
 <td>今月の利用数・PDF保存先フォルダID・ライセンス状態</td>
 <td>無料枠の管理と保存先の再利用</td>
 <td>利用者の Apps Script ユーザープロパティ</td>
@@ -53,15 +63,18 @@
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">4. Google ユーザーデータの取り扱い（Limited Use）</h2><a id="user-content-4-google-ユーザーデータの取り扱いlimited-use" class="anchor" aria-label="Permalink: 4. Google ユーザーデータの取り扱い（Limited Use）" href="#4-google-ユーザーデータの取り扱いlimited-use"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>本アドオンによる Google API から受け取った情報の使用および他アプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="nofollow">Google API Services User Data Policy</a>（Limited Use 要件を含む）を遵守します。取得した情報は、利用者に見える機能の提供・改善のためだけに使います。</p>
-<div class="markdown-heading"><h2 class="heading-element">5. 削除方法</h2><a id="user-content-5-削除方法" class="anchor" aria-label="Permalink: 5. 削除方法" href="#5-削除方法"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element">5. 保存期間と削除方法</h2><a id="user-content-5-保存期間と削除方法" class="anchor" aria-label="Permalink: 5. 保存期間と削除方法" href="#5-保存期間と削除方法"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
+<li>上の設定は Google 上の Apps Script の保存領域にあり、利用者が削除するまで残ります。提供者は閲覧できず、写しも持ちません。</li>
+<li>サイドバー「プラン」の「保存した設定を削除」で、自動返信の停止と、開いているシートの設定・PDF保存先・ライセンス情報の削除ができます（今月の利用数は無料枠の管理のため残ります）。</li>
+<li>削除についてのご依頼・ご質問は、上記の連絡先へお送りください。</li>
 <li>スプレッドシート側の設定：サイドバー「① 自動返信」で「停止」を押すと送信トリガーを削除します。アドオンを削除すると、以後の処理は行われません。</li>
 <li>アクセス権の取り消し：Google アカウントの「サードパーティ製のアプリとサービス」（<a href="https://myaccount.google.com/connections%EF%BC%89%E3%81%8B%E3%82%89%E6%9C%AC%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3%E3%81%B8%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%82%92%E5%89%8A%E9%99%A4%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%80%82" rel="nofollow">https://myaccount.google.com/connections）から本アドオンへのアクセスを削除できます。</a>
 </li>
 <li>作成されたシート・PDFは利用者のファイルとして残るため、不要な場合は利用者ご自身で削除してください。</li>
 </ul>
 <div class="markdown-heading"><h2 class="heading-element">6. 安全管理</h2><a id="user-content-6-安全管理" class="anchor" aria-label="Permalink: 6. 安全管理" href="#6-安全管理"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>通信は Google および Gumroad の HTTPS を使用します。外部への通信先は <a href="http://www.googleapis.com" rel="nofollow">www.googleapis.com</a> と api.gumroad.com に限定しています。</p>
+<p>通信は Google および Gumroad の HTTPS を使用します。保存する設定は Google の保存時暗号化で保護され、利用者の Google アカウントとスプレッドシートの共有権限でアクセスが管理されます。外部への通信先は <a href="http://www.googleapis.com" rel="nofollow">www.googleapis.com</a> と api.gumroad.com に限定しています。</p>
 <div class="markdown-heading"><h2 class="heading-element">7. 改定</h2><a id="user-content-7-改定" class="anchor" aria-label="Permalink: 7. 改定" href="#7-改定"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>本ポリシーを改定する場合は、このページで告知します。重要な変更は、最終更新日を更新したうえで掲載します。</p>
 
